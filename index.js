@@ -1,3 +1,7 @@
-const inputItem = document.getElementById("Input-Item") 
+const inputItem = document.getElementById("input-item")
 
-console.log(inputItem)
+const botaoAdicionar = document.getElementById("adicionar-item");
+
+botaoAdicionar.addEventListener("click", (evento) => { console.log(evento.target)
+
+})
